@@ -1,0 +1,333 @@
+body {
+    background: linear-gradient(135deg, #1e1e2f, #2d2d44);
+    margin: 0;
+    padding: 0;
+    font-family: 'poppins', sans-serif;
+    overflow-y: auto;
+    color: #fff;
+}
+
+#catalogo {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.produto:hover {
+    transform: scale(1.05);
+}
+
+.produto img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px
+}
+
+.produto h3{
+    font-size: 20px;
+    margin: 10px 0 5px;
+    justify-content: center;
+    justify-items: center;
+}
+
+.produto p {
+    font-size: 16px;
+    color: #ddd
+}
+
+.topo {
+    margin: 40px ;
+    text-align: left;
+    font-size: 50px;
+    color: rgb(4, 58, 33);
+    font-family: 'Playfair Display', serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.linha-produto {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between; 
+    gap: 30px;
+    margin-bottom: 40px;
+    padding: 0 40px;
+}
+
+.linha-esquerda {
+    flex-direction: row;
+}
+
+.linha-direita {
+    flex-direction: row-reverse;
+}
+
+.produto {
+    width: 280px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+}
+
+.ajuste1 {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    margin-top: 20px;
+}
+
+.ajuste2 {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.ajuste3 {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.texto-livre {
+    flex: 1;
+    font-size: 32px;
+    font-family: 'Playfair Display', serif;
+    color: #eee;
+    line-height: 1.4;
+    padding: 0;
+    max-width: 500px;
+    margin: 0;
+}
+
+.texto-esquerda {
+    margin-left: 5px;
+    margin-right: auto;
+    text-align: left;
+}
+
+.texto-direita {
+    margin-right: 5px;
+    margin-left: auto;
+    text-align: right;
+}
+
+
+
+
+@media (max-width: 600px) {
+
+    texto-livre {
+        font-size: 16px;
+        line-height: 1.3;
+        padding: 5px 10px;
+        text-align: center;
+    }
+
+    .linha-produto {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+
+    .produto:nth-child(odd) {
+        width: 45%;
+        float: left;
+        margin-right: 5%;
+        margin-bottom: 20px;
+        clear: none;
+    }
+
+    .produto:nth-child(even) {
+        width: 45%;
+        float: right;
+        margin-right: 5%;
+        margin-bottom: 20px;
+    }
+
+    .produto h3, .produto p {
+        font-size: 14px;
+        text-align: left;
+    }
+
+    .topo {
+        font-size: 28px;
+        margin-top: 20px;
+        text-align: left;
+    }
+
+    .produto {
+        width: 90%;
+        padding: 10px;
+    }
+
+    .produto h3 {
+        font-size: 16px;
+    }
+
+    .produto p {
+        font-size: 16px;
+    }
+
+    .linha-produto {
+        gap: 20px;
+        justify-content: center;
+    }
+}
+
+main#detalhes {
+    max-width: 600px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+}
+
+.img-detalhe {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+main#detalhes h2 {
+    font-size: 26px;
+    text-align: center;
+    margin-bottom: 15px;
+    color: white;
+}
+
+main#detalhes p {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #e0e0e0;
+}
+
+form {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+form input,
+form textarea {
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    outline: none;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+form input::placeholder,
+form textarea::placeholder {
+    color: #ccc;
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+form button {
+    padding: 14px;
+    font-size: 16px;
+    border: none;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    font-weight: bold;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.1), inset 0 0 10px rgba(255,255,255,0.2);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 12px 25px rgba(255, 255, 255, 0.2), inset 0 0 15px rgba(255,255,255,0.3);
+    transform: scale(1.02);
+}
+
+
+.container-obrigado {
+    max-width: 500px;
+    margin: 100px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 30px rgba(255,255,255,0.1);
+    color: white;
+}
+
+.container-obrigado h1 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.container-obrigado p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.botao-voltar {
+    display: inline-block;
+    padding: 12px 24px;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 15px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 20px rgba(255,255,255,0.1), inset 0 0 10px rgba(255,255,255,0.2);
+    transition: 0.3s;
+}
+
+.botao-voltar:hover {
+    background: rgba(255, 255, 255, 0.3), inset 0 0 15px rgba(255,255,255,0.3);
+    transform: scale(1.02);
+}
+
+.imagens-produto {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.img-detalhe {
+    flex: 1 1 250px;
+    width: 45%;
+    max-width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
